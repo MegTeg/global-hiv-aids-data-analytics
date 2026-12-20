@@ -151,4 +151,15 @@ RETURN
 
 The visual application is structured following cognitive load-reduction design principles, adopting a strict geometric grid format.
 
+📊 Key Analytical Findings
 
+By evaluating global HIV/AIDS metrics against World Bank Income Groups from 2000 to 2024, the dashboard reveals three core insights:
+• Economic Stratification Drives Survival (Mortality-to-Prevalence Ratio %): While High-Income nations actively manage large populations of People Living with HIV (PLHIV), their Mortality-to-Prevalence Ratio remains consistently low at 1.35%. In contrast, Low-Income nations experience a significantly higher ratio of 4.54%, demonstrating that national wealth directly dictates access to life-saving antiretroviral therapy (ART) and clinical care.
+• Healthcare Investment Reduces Disease Spread (Avg Health Expenditure % of GDP): Regions that allocate a higher percentage of GDP toward healthcare show a strong inverse correlation with Total New Infections. Sustained public health spending enables widespread testing and preventative care, flattening infection curves over time.
+
+🎯 Conclusion & Strategic Recommendations
+
+This analysis proves that economic development and healthcare funding are the primary determinants in transitioning HIV/AIDS from a fatal epidemic into a manageable chronic condition.
+To maximize the impact of global health interventions, funding and policy decisions should rely on normalized ratios rather than raw case counts alone:
+1. Prioritize High Mortality-to-Prevalence Regions: Direct clinical infrastructure and medication supply chains to regions with the highest Mortality-to-Prevalence ratios, as this metric pinpoints where patients are actively dying from treatable gaps in care.
+2. Sustain Preventative Funding: Maintain consistent GDP-indexed health expenditure in developing regions to prevent resurgence in new infections and protect long-term life expectancy gains.
